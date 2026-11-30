@@ -1,0 +1,10 @@
+# Términos a monitorear en MLA. 'segment' agrupa para el análisis.
+terms:
+  - { q: "mate", segment: "mate" }
+  - { q: "mate imperial", segment: "mate_imperial" }
+  - { q: "mate de calabaza", segment: "mate_calabaza" }
+  - { q: "mate acero inoxidable", segment: "mate_acero" }
+  - { q: "termo", segment: "termo" }
+  - { q: "termo stanley", segment: "termo_premium" }
+  - { q: "termo con cebador", segment: "termo_cebador" }
+  - { q: "set matero", segment: "kit_matero" }
